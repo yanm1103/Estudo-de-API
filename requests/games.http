@@ -1,0 +1,45 @@
+@hostname=localhost
+@port=3000
+
+### Traz todos os jogos
+GET http://{{hostname}}:{{port}}/api/v1/games
+?? status == 200
+
+### Traz todos os jogos mas filtra por nome
+GET http://{{hostname}}:{{port}}/api/v1/games?nome=mario
+?? status == 200
+?? body.length > 0
+
+### Traz um jogo por ID
+@id=2
+GET http://{{hostname}}:{{port}}/api/v1/games/{{id}}
+?? status == 200
+?? body nome == Dynasty Warriors 8: Xtreme Legends
+?? body preco > 0
+
+### Salvar um jogo novo
+POST http://{{hostname}}:{{port}}/api/v1/games
+Content-Type: application/json
+
+{
+    "nome": "Postal 2",
+    "publisher": "Running with Scissors",
+    "preco": 10.00
+}
+?? status == 201
+
+### Atualiza um jogo
+@id=6
+PUT http://{{hostname}}:{{port}}/api/v1/games/{{id}}
+Content-Type: application/json
+
+{
+    "nome": "Postal",
+    "descricao": "This can't be good for me, but I feel great."
+}
+
+### DELETA um jogo por ID
+@id=8
+DELETE http://{{hostname}}:{{port}}/api/v1/games/{{id}}
+?? status == 200
+?? body acknowledged == true

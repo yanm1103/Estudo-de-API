@@ -1,0 +1,28 @@
+{
+  "produtos": [
+    {
+      "id": 1,
+      "nome": "Super Mario Maker",
+      "preco": 200.00,
+      "publisher": "Nintendo"
+    },
+    {
+      "id": 2,
+      "nome": "Dynasty Warriors 8: Xtreme Legends",
+      "preco": 150.00,
+      "publisher": "Koei Tecmo"
+    },
+    {
+      "id": 3,
+      "nome": "Fallout: New Vegas",
+      "preco": 100.00,
+      "publisher": "Bethesda"
+    },
+    {
+      "id": 4,
+      "nome": "The Witcher 3: Wild Hunt",
+      "preco": 120.00,
+      "publisher": "CD Projekt"
+    }
+  ]
+}
