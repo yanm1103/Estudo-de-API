@@ -1,0 +1,72 @@
+[{
+  "_id": {
+    "$oid": "69e7d029d90e3c8557cb4d23"
+  },
+  "id": 1,
+  "nome": "Super Mario Bros.",
+  "preco": 200,
+  "publisher": "Nintendo",
+  "updatedAt": {
+    "$date": "2026-04-21T21:17:00.729Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "69e7d029d90e3c8557cb4d24"
+  },
+  "id": 2,
+  "nome": "Dynasty Warriors 8: Xtreme Legends",
+  "preco": 150,
+  "publisher": "Koei Tecmo"
+},
+{
+  "_id": {
+    "$oid": "69e7d029d90e3c8557cb4d25"
+  },
+  "id": 3,
+  "nome": "Fallout: New Vegas",
+  "preco": 100,
+  "publisher": "Bethesda"
+},
+{
+  "_id": {
+    "$oid": "69e7ddb16feedec1edff61a3"
+  },
+  "id": 5,
+  "nome": "Super Mario World",
+  "preco": 30,
+  "publisher": "Nintendo"
+},
+{
+  "_id": {
+    "$oid": "69e7e3f4862b7beef5d457c1"
+  },
+  "id": 6,
+  "nome": "Postal",
+  "preco": 10,
+  "publisher": "Running with Scissors",
+  "createdAt": {
+    "$date": "2026-04-21T20:54:12.009Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-21T21:12:19.382Z"
+  },
+  "__v": 0,
+  "descricao": "This can't be good for me, but I feel great."
+},
+{
+  "_id": {
+    "$oid": "69e7e9dc8654503da8d79982"
+  },
+  "id": 7,
+  "nome": "Postal 2",
+  "preco": 10,
+  "publisher": "Running with Scissors",
+  "createdAt": {
+    "$date": "2026-04-21T21:19:24.080Z"
+  },
+  "updatedAt": {
+    "$date": "2026-04-21T21:19:24.080Z"
+  },
+  "__v": 0
+}]
